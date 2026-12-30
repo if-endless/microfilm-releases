@@ -7,7 +7,7 @@
 <p align="center">A whole afternoon, one little roll of film.</p>
 
 <p align="center">
-  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>Windows · 64-bit</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/download/android-v1.0.0/microfilm.apk"><strong>Android · 10 or later</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">Release notes</a>
+  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>Windows · 64-bit</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/download/android-v1.1.0/microfilm.apk"><strong>Android · 10 or later</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">Release notes</a>
 </p>
 
 ![By the Pond, a hand-drawn strip of five photographs. A white bridge, a black swan, flowers, flecks of sunlight on water and a sleeping ginger cat.](media/by-the-pond-en.jpg)
@@ -22,22 +22,26 @@ On Windows, double-click the portable app. On Android, open the APK and follow t
 
 The app interface is currently in Chinese. The guide includes the labels you’ll see on screen.
 
-## Android　A sunset on the way home
+## Android　Three frames by the pond
 
-By the time the bus rounds the bend, the hills have faded to silhouettes. There’s still time to put the last few photographs together and write “Before sunset” on the first one.
+First, the white bridge. Then a black swan drawing ripples across the pond. By the third frame, the cat is still asleep in the shade. I write “A Midsummer Nap” beside it and tuck a little star among the leaves.
 
 <p align="center">
-  <img src="media/android-home.png" width="30%" alt="Android home with photo selection and local drafts">
-  <img src="media/android-studio.png" width="30%" alt="Four sunsets arranged in two rows of hand-drawn film">
-  <img src="media/android-frame.png" width="30%" alt="The single-frame editor with a star over a hill and a handwritten caption">
+  <img src="media/android-home.png" width="31%" alt="Android home with the three-frame By the Pond cover and a local draft">
+  <img src="media/android-studio.png" width="31%" alt="A white bridge, a black swan and a sleeping cat on the green Forest Specimen roll">
+  <img src="media/android-frame.png" width="31%" alt="Editing the photograph of the sleeping cat with a star sticker and handwritten caption">
 </p>
 
-1. **Pick photos** with 选择照片. Select several images to see the roll straight away. Hold and drag a thumbnail to reorder it. Tap 移除 to remove a frame or 撤销 to put it back. Pinch to zoom and double-tap to switch between one shot and the whole roll.
-2. **Arrange the roll.** In 版式 (Layout), choose a horizontal strip, vertical strip, grid or single frame. Choose film and canister styles in 画风. Open 单图编辑 to add a caption, edge lettering, sketches or stickers. 专业 covers negatives, formats, sprocket holes and processing notes.
-3. **Share a grid.** 九宫格拼图 arranges up to nine shots in one square. 切成九张 splits a finished piece into nine squares. A 3240-pixel canvas gives you nine 1080 × 1080 tiles. Select them in filename order from 01 to 09. The numbers stay off the pictures.
-4. **Save and share.** Open 导出 for JPG or PNG, pixel dimensions, background color, JPEG quality and segments for long rolls. 保存并分享 saves to the **microfilm** album and opens the Android share sheet.
+1. **Pick three photos.** Tap 选择照片 to open the available photo picker. Use 其他来源 to try another gallery or browse files. Hold and drag a thumbnail to change the order. Tap 移除 to remove a frame or 撤销 to bring it back.
+2. **Choose the paper.** Pick a horizontal strip in 版式. In 画风, select 森林标本 (Forest Specimen) and 浅色纸 (light paper). Look in the margins for pines, fern leaves and mushrooms. Each of the ten illustrated styles lets you change the film base, canister and leader. Pinch to zoom and tap 整卷 to see the whole piece again.
+3. **Leave a note for the cat.** Select the third frame and open 单图编辑 to add a caption, edge lettering, sketches or stickers. Open 专业 for negatives, formats, sprocket holes and processing notes.
+4. **Save and share.** Open 导出 to choose JPG or PNG, pixel dimensions, background color, JPEG quality and segments for long rolls. 保存并分享 saves to the **microfilm** album and opens the Android share sheet.
 
-The app follows your phone’s [light or dark appearance](media/android-night.png) while the exported background stays as you set it. Drafts save automatically on your phone. If an original moves, tap its missing thumbnail to reconnect it. Export anything you want to keep before uninstalling, which deletes your drafts.
+For a square post, 九宫格拼图 arranges up to nine photos in one image. 切成九张 splits a finished piece into nine squares. A 3240-pixel canvas gives you nine 1080 × 1080 tiles. Select them in filename order from 01 to 09. The numbers stay off the pictures.
+
+Tap the gear on the home screen to follow the system (跟随系统), choose light mode (白天) or switch to [dark mode (夜晚)](media/android-night.png). Your paper keeps its color in either mode.
+
+Drafts save automatically on your phone. If a gallery grants temporary access, microfilm asks before keeping a local copy. Tap the missing thumbnail to reconnect a photo that has moved. Uninstalling removes drafts and in-app copies, so export any work you want to keep first.
 
 ## Windows　Spread the afternoon across your desk
 
@@ -87,7 +91,7 @@ Click **应用标注** (Apply) to return to the roll. The editor also includes s
 
 ### Downloads, updates and privacy
 
-**Android 1.0.0** · [APK](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.0.0/microfilm.apk) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.0.0/SHA256SUMS.txt). The gear on the home screen lets you disable startup checks or check manually. Confirm the download and the app checks the file, package name, version and signing certificate before Android asks you to install it. Update in place to keep your drafts.
+**Android 1.1.0** · [APK](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.1.0/microfilm.apk) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.1.0/SHA256SUMS.txt). The gear on the home screen lets you disable startup checks or check manually. Confirm the download and the app checks the file, package name, version and signing certificate before Android asks you to install it. Update in place to keep your drafts.
 
 **Windows 64-bit** · [Portable app](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/latest/download/SHA256SUMS.txt).
 

@@ -7,7 +7,7 @@
 <p align="center">把散落在相册里的一个下午，接回一卷胶片。</p>
 
 <p align="center">
-  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>下载 Windows 版 · 64 位</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/download/android-v1.0.0/microfilm.apk"><strong>下载 Android 版 · 10 及以上</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">更新记录</a>
+  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>下载 Windows 版 · 64 位</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/download/android-v1.1.0/microfilm.apk"><strong>下载 Android 版 · 10 及以上</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">更新记录</a>
 </p>
 
 ![《池畔散记》手绘胶卷。白桥、黑天鹅、花丛、水面的碎光和一只熟睡的橘猫。](media/by-the-pond.jpg)
@@ -20,22 +20,26 @@
 
 Windows 便携版下载后双击运行。Android 版下载 APK 后按系统提示安装。两端均为中文界面，无需登录。
 
-## Android　回家的路上，先把晚霞洗出来
+## Android　把池边的午后，收进三格
 
-车窗外的山只剩下一层剪影。趁天色还没暗，把刚才拍的几张排在一起，给第一张写上「日落之前」。
+第一格，白桥。第二格，黑天鹅划开的水纹。走到第三格，橘猫还在树荫里睡觉。我把「夏日午睡」写在它身旁，又轻轻贴了一颗星。
 
 <p align="center">
-  <img src="media/android-home.png" width="30%" alt="手机首页，选择照片与最近草稿">
-  <img src="media/android-studio.png" width="30%" alt="山间来信，四张日落排成两行手绘胶卷">
-  <img src="media/android-frame.png" width="30%" alt="单图编辑，山峰上贴了一颗星，照片下方写着日落之前">
+  <img src="media/android-home.png" width="31%" alt="安卓首页的三格《池畔散记》和本机草稿">
+  <img src="media/android-studio.png" width="31%" alt="森林标本画风，白桥、黑天鹅和橘猫排在绿色胶卷上">
+  <img src="media/android-frame.png" width="31%" alt="橘猫的单图编辑页，带星星贴纸和夏日午睡手写文案">
 </p>
 
-1. **选照片**　从系统相册或文件中多选，直接看整卷。长按下方缩略图拖动排序，点「移除」可暂时拿掉一张，点「撤销」放回来。双指缩放，双击在单帧与整卷间切换。
-2. **排成一卷**　在「版式」切换横卷、竖卷、网格或单张。「画风」里选胶卷与暗盒，「单图编辑」里写文案、换边字、画画或贴表情。「专业」里可以改正负片、画幅、齿孔和冲扫信息。
-3. **发到朋友圈**　「九宫格拼图」把最多九张照片拼成一张方图。「切成九张」把整幅作品切开。比如将总图设为 3240 像素，就能得到九张 1080 × 1080 的方图。按文件名末尾的 01–09 选图，编号不会印在照片上。
-4. **保存并分享**　在「导出」中选 JPG 或 PNG，调整像素、背景、JPG 画质，长卷还可分段。成品存入手机的 **microfilm** 相簿，可直接用系统分享。
+1. **从相册挑三张**　点「选择照片」，手机会自动打开可用的选图界面。想换个图库或从文件夹挑选，点「其他来源」。长按缩略图拖动换位，点「移除」拿掉一张，点「撤销」放回来。
+2. **给胶卷挑一张纸**　在「版式」选横卷，在「画风」选「森林标本」和浅色纸。松树、蕨叶和小蘑菇会落在纸边。十款手绘画风都可以换片基色、暗盒和卷尾。双指放大看细节，点「整卷」回到全图。
+3. **给猫写一句话**　选中第三帧，打开「单图编辑」，写文案、换边字、画画或贴表情。想试试负片、别的画幅或齿孔，可以打开「专业」。
+4. **保存或分享**　「导出」里可以选 JPG 或 PNG，调整像素、背景和 JPG 画质，长卷还可分段。成品存入手机的 **microfilm** 相簿，可直接用系统分享。
 
-界面跟随手机切换[深浅色](media/android-night.png)，不会改变成品的背景色。草稿自动保存在本机。原片移走后，可点失联的缩略图重新关联。请在卸载前导出想留下的作品，卸载会清除草稿。
+想发朋友圈，选「九宫格拼图」能把最多九张照片拼成一张方图。「切成九张」则把整幅作品切开。总图设为 3240 像素，就能得到九张 1080 × 1080 的方图。按文件名末尾的 01–09 选图，编号不会印在照片上。
+
+首页齿轮里可选「跟随系统」「白天」或[「夜晚」](media/android-night.png)。界面切换明暗时，作品的纸色保持不变。
+
+草稿自动保存在本机。部分图库只提供临时读取权限，应用会先询问是否保留本机副本。若原片移走，点失联的缩略图即可重新关联。卸载会清除草稿和应用内的照片副本，请先导出想留下的作品。
 
 ## Windows　把整个下午铺在桌上
 
@@ -85,7 +89,7 @@ Windows 便携版下载后双击运行。Android 版下载 APK 后按系统提�
 
 ### 下载、更新与隐私
 
-**Android 1.0.0**　[安装包](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.0.0/microfilm.apk) · [校验值](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.0.0/SHA256SUMS.txt)。首页右上角齿轮可关闭启动检查或手动检查。确认下载后，应用核对文件、包名、版本与签名，再由你在系统界面确认安装。更新请直接覆盖安装，保留本机草稿。
+**Android 1.1.0**　[安装包](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.1.0/microfilm.apk) · [校验值](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.1.0/SHA256SUMS.txt)。首页右上角齿轮可关闭启动检查或手动检查。确认下载后，应用核对文件、包名、版本与签名，再由你在系统界面确认安装。更新请直接覆盖安装，保留本机草稿。
 
 **Windows 64 位**　[便携版](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) · [校验值](https://github.com/if-endless/microfilm-releases/releases/latest/download/SHA256SUMS.txt)。
 
