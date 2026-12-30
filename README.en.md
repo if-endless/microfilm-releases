@@ -7,7 +7,7 @@
 <p align="center">A whole afternoon, one little roll of film.</p>
 
 <p align="center">
-  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>Download for Windows · 64-bit</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">Release notes</a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/SHA256SUMS.txt">Checksums</a>
+  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>Windows · 64-bit</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/download/android-v1.0.0/microfilm.apk"><strong>Android · 10 or later</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">Release notes</a>
 </p>
 
 ![By the Pond, a hand-drawn strip of five photographs. A white bridge, a black swan, flowers, flecks of sunlight on water and a sleeping ginger cat.](media/by-the-pond-en.jpg)
@@ -16,11 +16,30 @@
 
 Just past the white bridge, a black swan. A breeze came up and scattered the sunlight across the pond. On the bank, the cat slept through it all. Back home, I nearly cut the frame of nothing but water. Then I put it just before the cat and liked the way the afternoon slowed down.
 
-**microfilm** is a desktop photo editor for making film strips. Pick a few photographs, put them in order and add a line in your own words. Save a long roll, a contact sheet or a single frame with its sprocket holes intact.
+**microfilm** turns photographs into strips of film. Pick a few shots, put them in order and add a line in your own words. Save a long roll, a grid or a single frame with its sprocket holes intact.
 
-The Windows app is portable. Double-click the download to start. No installation or sign-in is required. **The Android APK is not available yet.** It will be listed here when ready.
+On Windows, double-click the portable app. On Android, open the APK and follow the installation prompts. Neither app requires an account.
 
 The app interface is currently in Chinese. The guide includes the labels you’ll see on screen.
+
+## Android　A sunset on the way home
+
+By the time the bus rounds the bend, the hills have faded to silhouettes. There’s still time to put the last few photographs together and write “Before sunset” on the first one.
+
+<p align="center">
+  <img src="media/android-home.png" width="30%" alt="Android home with photo selection and local drafts">
+  <img src="media/android-studio.png" width="30%" alt="Four sunsets arranged in two rows of hand-drawn film">
+  <img src="media/android-frame.png" width="30%" alt="The single-frame editor with a star over a hill and a handwritten caption">
+</p>
+
+1. **Pick photos** with 选择照片. Select several images to see the roll straight away. Hold and drag a thumbnail to reorder it. Tap 移除 to remove a frame or 撤销 to put it back. Pinch to zoom and double-tap to switch between one shot and the whole roll.
+2. **Arrange the roll.** In 版式 (Layout), choose a horizontal strip, vertical strip, grid or single frame. Choose film and canister styles in 画风. Open 单图编辑 to add a caption, edge lettering, sketches or stickers. 专业 covers negatives, formats, sprocket holes and processing notes.
+3. **Share a grid.** 九宫格拼图 arranges up to nine shots in one square. 切成九张 splits a finished piece into nine squares. A 3240-pixel canvas gives you nine 1080 × 1080 tiles. Select them in filename order from 01 to 09. The numbers stay off the pictures.
+4. **Save and share.** Open 导出 for JPG or PNG, pixel dimensions, background color, JPEG quality and segments for long rolls. 保存并分享 saves to the **microfilm** album and opens the Android share sheet.
+
+The app follows your phone’s [light or dark appearance](media/android-night.png) while the exported background stays as you set it. Drafts save automatically on your phone. If an original moves, tap its missing thumbnail to reconnect it. Export anything you want to keep before uninstalling, which deletes your drafts.
+
+## Windows　Spread the afternoon across your desk
 
 ## 01　Leave a frame for the water
 
@@ -68,6 +87,10 @@ Click **应用标注** (Apply) to return to the roll. The editor also includes s
 
 ### Downloads, updates and privacy
 
+**Android 1.0.0** · [APK](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.0.0/microfilm.apk) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.0.0/SHA256SUMS.txt). The gear on the home screen lets you disable startup checks or check manually. Confirm the download and the app checks the file, package name, version and signing certificate before Android asks you to install it. Update in place to keep your drafts.
+
+**Windows 64-bit** · [Portable app](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/latest/download/SHA256SUMS.txt).
+
 Save [microfilm.exe](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) in a folder you can write to. If you’re using 1.1.2 or earlier, download the current version manually. If the app doesn’t reopen after an update, double-click the executable again.
 
 Since 1.2.0, microfilm checks GitHub for stable Windows releases at startup. The gear in the lower left opens **设置** (Settings), where you can disable automatic checks or check manually. A download starts only after you confirm. Once the file is verified, restart immediately or finish your work and update on exit. Export your edits first.
@@ -75,17 +98,18 @@ Since 1.2.0, microfilm checks GitHub for stable Windows releases at startup. The
 <details>
 <summary>How do I verify my download?</summary>
 
-Open the release matching your download and get <code>SHA256SUMS.txt</code> from <strong>Assets</strong>. Open PowerShell in the folder containing the program and compare the result of this command with the SHA-256 value in the text file.
+Get <code>SHA256SUMS.txt</code> from the release for your platform. Open PowerShell in your download folder, run the line for your file, and compare the result with the SHA-256 value in the text file.
 
 ```powershell
 Get-FileHash .\microfilm.exe -Algorithm SHA256
+Get-FileHash .\microfilm.apk -Algorithm SHA256
 ```
 
 This is the official download repository. GitHub’s automatic “Source code” archives contain the public guides and sample media. The application source is private.
 
 </details>
 
-Photos are processed on your computer. You can edit and export offline. Update checks contact GitHub without uploading photographs, file paths or annotations. Windows Settings also includes a WeChat contact and an optional donation code. All features are available without a donation.
+Photos are processed on your device. You can edit and export offline. Update checks contact GitHub without uploading photographs, file paths or annotations. Windows Settings also includes a WeChat contact and an optional donation code. All features are available without a donation.
 
 <p align="center"><em>May each roll bring back a little of how it felt to be there.</em></p>
 <p align="center"><a href="README.md">简体中文</a>　·　<a href="https://github.com/if-endless/microfilm-releases/releases">All releases</a></p>

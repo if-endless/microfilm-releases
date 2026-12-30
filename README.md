@@ -7,7 +7,7 @@
 <p align="center">把散落在相册里的一个下午，接回一卷胶片。</p>
 
 <p align="center">
-  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>下载 Windows 版 · 64 位</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">更新记录</a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/SHA256SUMS.txt">校验值</a>
+  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>下载 Windows 版 · 64 位</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/download/android-v1.0.0/microfilm.apk"><strong>下载 Android 版 · 10 及以上</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">更新记录</a>
 </p>
 
 ![《池畔散记》手绘胶卷。白桥、黑天鹅、花丛、水面的碎光和一只熟睡的橘猫。](media/by-the-pond.jpg)
@@ -16,9 +16,28 @@
 
 走过白桥，拍一只黑天鹅。风把水面吹得亮晶晶的，岸边的猫连耳朵都没动一下。回家选片时，原本想删掉那张只有水的照片。把它放到猫的前面，忽然觉得，这里就该慢一点。
 
-**microfilm** 是一款桌面胶卷拼图工具。选几张照片，排好先后，写上几句旁白，就能导出一卷长图、一页接触印相，或只留一张带齿孔的照片。
+**microfilm** 是一款胶卷拼图工具。选几张照片，排好先后，写上几句旁白，就能导出一卷长图、一页拼图，或只留一张带齿孔的照片。
 
-Windows 便携版下载后双击运行，免安装、免登录。**Android 版尚未发布 APK**，推出后也会在这里提供下载。
+Windows 便携版下载后双击运行。Android 版下载 APK 后按系统提示安装。两端均为中文界面，无需登录。
+
+## Android　回家的路上，先把晚霞洗出来
+
+车窗外的山只剩下一层剪影。趁天色还没暗，把刚才拍的几张排在一起，给第一张写上「日落之前」。
+
+<p align="center">
+  <img src="media/android-home.png" width="30%" alt="手机首页，选择照片与最近草稿">
+  <img src="media/android-studio.png" width="30%" alt="山间来信，四张日落排成两行手绘胶卷">
+  <img src="media/android-frame.png" width="30%" alt="单图编辑，山峰上贴了一颗星，照片下方写着日落之前">
+</p>
+
+1. **选照片**　从系统相册或文件中多选，直接看整卷。长按下方缩略图拖动排序，点「移除」可暂时拿掉一张，点「撤销」放回来。双指缩放，双击在单帧与整卷间切换。
+2. **排成一卷**　在「版式」切换横卷、竖卷、网格或单张。「画风」里选胶卷与暗盒，「单图编辑」里写文案、换边字、画画或贴表情。「专业」里可以改正负片、画幅、齿孔和冲扫信息。
+3. **发到朋友圈**　「九宫格拼图」把最多九张照片拼成一张方图。「切成九张」把整幅作品切开。比如将总图设为 3240 像素，就能得到九张 1080 × 1080 的方图。按文件名末尾的 01–09 选图，编号不会印在照片上。
+4. **保存并分享**　在「导出」中选 JPG 或 PNG，调整像素、背景、JPG 画质，长卷还可分段。成品存入手机的 **microfilm** 相簿，可直接用系统分享。
+
+界面跟随手机切换[深浅色](media/android-night.png)，不会改变成品的背景色。草稿自动保存在本机。原片移走后，可点失联的缩略图重新关联。请在卸载前导出想留下的作品，卸载会清除草稿。
+
+## Windows　把整个下午铺在桌上
 
 ## 01　选片，留一格给水面
 
@@ -66,6 +85,10 @@ Windows 便携版下载后双击运行，免安装、免登录。**Android 版�
 
 ### 下载、更新与隐私
 
+**Android 1.0.0**　[安装包](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.0.0/microfilm.apk) · [校验值](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.0.0/SHA256SUMS.txt)。首页右上角齿轮可关闭启动检查或手动检查。确认下载后，应用核对文件、包名、版本与签名，再由你在系统界面确认安装。更新请直接覆盖安装，保留本机草稿。
+
+**Windows 64 位**　[便携版](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) · [校验值](https://github.com/if-endless/microfilm-releases/releases/latest/download/SHA256SUMS.txt)。
+
 将 [microfilm.exe](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) 放在自己有写入权限的文件夹。使用 1.1.2 等旧版的朋友，首次升级请手动下载。若升级后没有自动打开窗口，请重新双击程序。
 
 从 1.2.0 起，Windows 版启动时会检查 GitHub 正式版。左下角齿轮「设置」可关闭自动检查或手动检查。发现新版时，确认后才会下载并校验。可立即重启，或先完成编辑，等正常退出时再更新。请先保存作品。
@@ -73,10 +96,11 @@ Windows 便携版下载后双击运行，免安装、免登录。**Android 版�
 <details>
 <summary>如何核对下载的文件？</summary>
 
-打开与下载版本对应的发布页，在 <strong>Assets</strong> 中下载 <code>SHA256SUMS.txt</code>。在程序所在文件夹打开 PowerShell，运行以下命令，将结果与文本里的 SHA-256 对照。
+在对应平台的发布页下载 <code>SHA256SUMS.txt</code>。在保存下载文件的文件夹中打开 PowerShell，按文件名选择下面一条命令，将结果与文本里的 SHA-256 对照。
 
 ```powershell
 Get-FileHash .\microfilm.exe -Algorithm SHA256
+Get-FileHash .\microfilm.apk -Algorithm SHA256
 ```
 
 这个仓库只提供程序、说明和示例。GitHub 自动生成的 Source code 压缩包仅包含本页文档和演示素材。应用源码保持私有。
