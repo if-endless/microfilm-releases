@@ -7,7 +7,7 @@
 <p align="center">把散落在相册里的一个下午，接回一卷胶片。</p>
 
 <p align="center">
-  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>下载 Windows 版 · 64 位</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/download/android-v1.2.0/microfilm.apk"><strong>下载 Android 版 · 10 及以上</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">更新记录</a>
+  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>下载 Windows 版 · 64 位</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/download/android-v1.3.0/microfilm.apk"><strong>下载 Android 版 · 10 及以上</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">更新记录</a>
 </p>
 
 ![《池畔散记》手绘胶卷。白桥、黑天鹅、花丛、水面的碎光和一只熟睡的橘猫。](media/by-the-pond.jpg)
@@ -19,6 +19,20 @@
 **microfilm** 是一款胶卷拼图工具。选几张照片，排好先后，写上几句旁白，就能导出一卷长图、一页拼图，或只留一张带齿孔的照片。
 
 Windows 便携版下载后双击运行。Android 版下载 APK 后按系统提示安装。两端均为中文界面，无需登录。
+
+## 自由手账　让黑天鹅游出第二格
+
+那天下午，黑天鹅只在镜头前停了一小会儿。洗出照片，才想到可以让它再游一趟。把第二格做成贴纸，斜斜地贴在纸边，沿着粉色箭头往回看，正好读到一句「遇见你啦」。
+
+<p align="center">
+  <img src="media/windows-journal.png" width="72%" alt="Windows 自由手账，纸边贴着黑天鹅，粉色箭头越过齿孔指向第二格">
+  <img src="media/android-journal.png" width="22%" alt="Android 夜晚模式，手写字、箭头和黑天鹅贴纸落在三格胶卷的留白里">
+</p>
+
+- **Windows**　在整卷预览上方打开「自由手账」，从底部选一种[贴纸画法](media/journal-stickers.png)，再点一张照片。用画笔把两格连起来，或在纸边写几个字。点「应用到胶卷」后，记得在换照片来源或退出前导出。
+- **Android**　点预览底栏的「手账」→ [照片贴纸](media/android-sticker.png)，选一张照片，试试彩铅、速写和复古。点「贴到手账」，拖红色圆点调大小和角度。点「完成」后，贴纸、文字和笔迹会随本机草稿一起保存。
+
+想让一句话跟着照片换位置，就写在「单图编辑」里。想让它留在纸上，就写进手账。照片贴纸在本机生成，原片保持不变。
 
 ## 借一点池水的颜色
 
@@ -104,9 +118,9 @@ Windows 打开「个性化」，Android 打开「画风」。试试用同一组�
 
 ### 下载、更新与隐私
 
-**Android 1.2.0**　[安装包](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.2.0/microfilm.apk) · [校验值](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.2.0/SHA256SUMS.txt)。首页右上角齿轮可关闭启动检查或手动检查。确认下载后，应用核对文件、包名、版本与签名，再由你在系统界面确认安装。更新请直接覆盖安装，保留本机草稿。
+**Android 1.3.0**　[安装包](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.3.0/microfilm.apk) · [校验值](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.3.0/SHA256SUMS.txt)。首页右上角齿轮可关闭启动检查或手动检查。确认下载后，应用核对文件、包名、版本与签名，再由你在系统界面确认安装。更新请直接覆盖安装，保留本机草稿。
 
-**Windows 1.2.2 · 64 位**　[便携版](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) · [校验值](https://github.com/if-endless/microfilm-releases/releases/latest/download/SHA256SUMS.txt)。
+**Windows 1.3.0 · 64 位**　[便携版](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) · [校验值](https://github.com/if-endless/microfilm-releases/releases/latest/download/SHA256SUMS.txt)。
 
 将 [microfilm.exe](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) 放在自己有写入权限的文件夹。使用 1.1.2 等旧版的朋友，首次升级请手动下载。若升级后没有自动打开窗口，请重新双击程序。
 

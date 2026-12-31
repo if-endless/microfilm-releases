@@ -7,7 +7,7 @@
 <p align="center">A whole afternoon, one little roll of film.</p>
 
 <p align="center">
-  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>Windows · 64-bit</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/download/android-v1.2.0/microfilm.apk"><strong>Android · 10 or later</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">Release notes</a>
+  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>Windows · 64-bit</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/download/android-v1.3.0/microfilm.apk"><strong>Android · 10 or later</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">Release notes</a>
 </p>
 
 ![By the Pond, a hand-drawn strip of five photographs. A white bridge, a black swan, flowers, flecks of sunlight on water and a sleeping ginger cat.](media/by-the-pond-en.jpg)
@@ -21,6 +21,20 @@ Just past the white bridge, a black swan. A breeze came up and scattered the sun
 On Windows, double-click the portable app. On Android, open the APK and follow the installation prompts. Neither app requires an account.
 
 The app interface is currently in Chinese. The guide includes the labels you’ll see on screen.
+
+## A journal for the whole roll　The swan leaves frame two
+
+The black swan stayed in front of the lens for just a moment. On paper, it gets a second swim. I made a sticker from frame two, tilted it in the margin and followed the pink arrow back to a handwritten greeting. “There you are!”
+
+<p align="center">
+  <img src="media/windows-journal.png" width="72%" alt="Windows journal with a swan sticker in the margin and a pink arrow crossing the sprocket holes into frame two">
+  <img src="media/android-journal.png" width="22%" alt="Android journal in dark mode with lettering, an arrow and a swan sticker around a three-frame roll">
+</p>
+
+- **Windows**　Open 自由手账 above the roll preview. Choose one of [three sticker styles](media/journal-stickers.png) at the bottom, then click a photograph. Draw a line between frames or write in the margin. Click 应用到胶卷 to apply your work and export it before switching photo sources or quitting.
+- **Android**　Tap 手账 below the preview and open [照片贴纸](media/android-sticker.png). Pick a frame and try coloured pencil, sketch or vintage. Tap 贴到手账 and drag the red dot to resize and rotate the sticker. Tap 完成 to keep the stickers, lettering and strokes in your local draft.
+
+Write in 单图编辑 if you want a note to travel with its photograph. Write in 手账 if you want it to stay on the page. Stickers are made on your device, leaving the original photos untouched.
 
 ## A little colour from the pond
 
@@ -106,9 +120,9 @@ Click **应用标注** (Apply) to return to the roll. The editor also includes s
 
 ### Downloads, updates and privacy
 
-**Android 1.2.0** · [APK](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.2.0/microfilm.apk) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.2.0/SHA256SUMS.txt). The gear on the home screen lets you disable startup checks or check manually. Confirm the download and the app checks the file, package name, version and signing certificate before Android asks you to install it. Update in place to keep your drafts.
+**Android 1.3.0** · [APK](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.3.0/microfilm.apk) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.3.0/SHA256SUMS.txt). The gear on the home screen lets you disable startup checks or check manually. Confirm the download and the app checks the file, package name, version and signing certificate before Android asks you to install it. Update in place to keep your drafts.
 
-**Windows 1.2.2 · 64-bit** · [Portable app](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/latest/download/SHA256SUMS.txt).
+**Windows 1.3.0 · 64-bit** · [Portable app](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/latest/download/SHA256SUMS.txt).
 
 Save [microfilm.exe](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) in a folder you can write to. If you’re using 1.1.2 or earlier, download the current version manually. If the app doesn’t reopen after an update, double-click the executable again.
 
