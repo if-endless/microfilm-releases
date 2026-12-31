@@ -7,7 +7,7 @@
 <p align="center">把散落在相册里的一个下午，接回一卷胶片。</p>
 
 <p align="center">
-  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>下载 Windows 版 · 64 位</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/download/android-v1.1.0/microfilm.apk"><strong>下载 Android 版 · 10 及以上</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">更新记录</a>
+  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>下载 Windows 版 · 64 位</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/download/android-v1.2.0/microfilm.apk"><strong>下载 Android 版 · 10 及以上</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">更新记录</a>
 </p>
 
 ![《池畔散记》手绘胶卷。白桥、黑天鹅、花丛、水面的碎光和一只熟睡的橘猫。](media/by-the-pond.jpg)
@@ -19,6 +19,21 @@
 **microfilm** 是一款胶卷拼图工具。选几张照片，排好先后，写上几句旁白，就能导出一卷长图、一页拼图，或只留一张带齿孔的照片。
 
 Windows 便携版下载后双击运行。Android 版下载 APK 后按系统提示安装。两端均为中文界面，无需登录。
+
+## 借一点池水的颜色
+
+第二格里的黑天鹅，缩小到一枚邮票的大小，刚好能印在暗盒上。旁边签个名，写下「SUMMER 2026」。以后再见到这卷，就知道是哪一年的夏天。
+
+<p align="center">
+  <img src="media/windows-palette.png" width="72%" alt="Windows 个性化面板从三张实拍取色，并锁定带黑天鹅标志的暗盒">
+  <img src="media/android-designer.png" width="22%" alt="Android 暗盒设计页，松树徽记、黑天鹅照片和手写签名印在哑光标签上">
+</p>
+
+Windows 打开「个性化」，Android 打开「画风」。试试用同一组照片做两卷。
+
+1. 点 **照片取色**，让片基、纸张和标签借用照片里的颜色。点色块可以微调。照片本身的颜色保持不变。
+2. 喜欢这张纸，就锁定 **配色**，再点 **再冲一卷** 换个画风和暗盒。胶卷盲盒备了十组配色，也能单独锁定画风或暗盒。想回到上一版，点 **撤销**。
+3. 打开暗盒开关，点 **设计暗盒**。写名称、ISO、系列和签名，选徽记与质感。手机可以挑本卷的一帧做标志，随草稿保存。电脑可以从本机选标志图片，关闭程序后需重新选择。
 
 ## Android　把池边的午后，收进三格
 
@@ -89,9 +104,9 @@ Windows 便携版下载后双击运行。Android 版下载 APK 后按系统提�
 
 ### 下载、更新与隐私
 
-**Android 1.1.0**　[安装包](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.1.0/microfilm.apk) · [校验值](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.1.0/SHA256SUMS.txt)。首页右上角齿轮可关闭启动检查或手动检查。确认下载后，应用核对文件、包名、版本与签名，再由你在系统界面确认安装。更新请直接覆盖安装，保留本机草稿。
+**Android 1.2.0**　[安装包](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.2.0/microfilm.apk) · [校验值](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.2.0/SHA256SUMS.txt)。首页右上角齿轮可关闭启动检查或手动检查。确认下载后，应用核对文件、包名、版本与签名，再由你在系统界面确认安装。更新请直接覆盖安装，保留本机草稿。
 
-**Windows 64 位**　[便携版](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) · [校验值](https://github.com/if-endless/microfilm-releases/releases/latest/download/SHA256SUMS.txt)。
+**Windows 1.2.2 · 64 位**　[便携版](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) · [校验值](https://github.com/if-endless/microfilm-releases/releases/latest/download/SHA256SUMS.txt)。
 
 将 [microfilm.exe](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) 放在自己有写入权限的文件夹。使用 1.1.2 等旧版的朋友，首次升级请手动下载。若升级后没有自动打开窗口，请重新双击程序。
 

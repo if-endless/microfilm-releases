@@ -7,7 +7,7 @@
 <p align="center">A whole afternoon, one little roll of film.</p>
 
 <p align="center">
-  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>Windows · 64-bit</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/download/android-v1.1.0/microfilm.apk"><strong>Android · 10 or later</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">Release notes</a>
+  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>Windows · 64-bit</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/download/android-v1.2.0/microfilm.apk"><strong>Android · 10 or later</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">Release notes</a>
 </p>
 
 ![By the Pond, a hand-drawn strip of five photographs. A white bridge, a black swan, flowers, flecks of sunlight on water and a sleeping ginger cat.](media/by-the-pond-en.jpg)
@@ -21,6 +21,21 @@ Just past the white bridge, a black swan. A breeze came up and scattered the sun
 On Windows, double-click the portable app. On Android, open the APK and follow the installation prompts. Neither app requires an account.
 
 The app interface is currently in Chinese. The guide includes the labels you’ll see on screen.
+
+## A little colour from the pond
+
+The swan in the second frame fits on the canister if you make it small enough. I signed beside it and wrote “SUMMER 2026” on the label. Years from now, I’ll know which summer this was.
+
+<p align="center">
+  <img src="media/windows-palette.png" width="72%" alt="Three photos on Windows with a sampled palette and a locked canister bearing a tiny black swan">
+  <img src="media/android-designer.png" width="22%" alt="Android canister designer with a pine badge, a swan photo and a signature on a matte label">
+</p>
+
+Open **个性化** (Personalise) on Windows or **画风** (Style) on Android. Try two takes on the same afternoon.
+
+1. Tap **照片取色** to borrow colours from your photos for the film base, paper and label. Tap a swatch to fine-tune it. The photos keep their original colours.
+2. Like the paper? Lock **配色** (Colours), then tap **再冲一卷** to try another style and canister. There are ten palettes to explore. You can also lock the style or the canister, or tap **撤销** to go back a step.
+3. Switch on **暗盒** and open **设计暗盒** to add a name, ISO, series, signature, badge and finish. Android can print a tiny frame from this roll on the label and save it with the draft. Windows lets you choose a local logo for the current session.
 
 ## Android　Three frames by the pond
 
@@ -91,9 +106,9 @@ Click **应用标注** (Apply) to return to the roll. The editor also includes s
 
 ### Downloads, updates and privacy
 
-**Android 1.1.0** · [APK](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.1.0/microfilm.apk) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.1.0/SHA256SUMS.txt). The gear on the home screen lets you disable startup checks or check manually. Confirm the download and the app checks the file, package name, version and signing certificate before Android asks you to install it. Update in place to keep your drafts.
+**Android 1.2.0** · [APK](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.2.0/microfilm.apk) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.2.0/SHA256SUMS.txt). The gear on the home screen lets you disable startup checks or check manually. Confirm the download and the app checks the file, package name, version and signing certificate before Android asks you to install it. Update in place to keep your drafts.
 
-**Windows 64-bit** · [Portable app](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/latest/download/SHA256SUMS.txt).
+**Windows 1.2.2 · 64-bit** · [Portable app](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/latest/download/SHA256SUMS.txt).
 
 Save [microfilm.exe](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) in a folder you can write to. If you’re using 1.1.2 or earlier, download the current version manually. If the app doesn’t reopen after an update, double-click the executable again.
 
