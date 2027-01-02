@@ -7,7 +7,7 @@
 <p align="center">A whole afternoon, one little roll of film.</p>
 
 <p align="center">
-  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>Windows · 64-bit</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/download/android-v1.3.0/microfilm.apk"><strong>Android · 10 or later</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">Release notes</a>
+  <a href="https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe"><strong>Windows · 64-bit</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases/download/android-v1.4.0/microfilm.apk"><strong>Android · 10 or later</strong></a>　　<a href="https://github.com/if-endless/microfilm-releases/releases">Release notes</a>
 </p>
 
 ![By the Pond, a hand-drawn strip of five photographs. A white bridge, a black swan, flowers, flecks of sunlight on water and a sleeping ginger cat.](media/by-the-pond-en.jpg)
@@ -21,6 +21,25 @@ Just past the white bridge, a black swan. A breeze came up and scattered the sun
 On Windows, double-click the portable app. On Android, open the APK and follow the installation prompts. Neither app requires an account.
 
 The app interface is currently in Chinese. The guide includes the labels you’ll see on screen.
+
+## Film scenes　Hang two rows of photographs to dry
+
+On Windows, open **个性化 → 胶卷实景**. On Android, tap **实景** below the preview. Pick six photos, arrange three per row and try **绳上晾晒** (Drying line). Set the light to 225° (top left) and watch where the pegs cast their shadows.
+
+Try a gently curved strip, a spiral, a roll on a wooden desk, a darkroom lightbox, an archive envelope, a clear sleeve or a scatter of instant prints. Choose walnut, light oak, grey stone or black leather. Adjust shadow strength and depth-of-field blur separately. Set either to 0 to turn it off.
+
+Scenes fit up to six photos per row. Check the position of your journal notes after switching scenes. Android can export the entire scene or split it into nine squares. For segmented exports, switch back to **平面** (Flat).
+
+## On the back　A postcard from the white bridge
+
+On Windows, double-click a photo and choose **翻到背面写故事**. On Android, open **单图编辑 → 背面**. Pick **五孔桥** (Five-Arch Bridge) from ten built-in illustrations and write a line above the bridge, like “Let’s cross this bridge again next time.” You have up to 120 characters across six lines. Date, location, mood and camera settings are optional.
+
+Whole-roll exports show the fronts only. Export a single frame as a postcard, a front-and-back pair or a seven-second silent MP4 that flips the photo over. On Windows, export before quitting as stories last only for the current session. On Android, tap **导出故事** to save or share, and **完成** to keep the story in your local draft.
+
+<p align="center">
+  <img src="media/android-scene.png" width="32%" alt="Android scene controls showing a spiral of film on a walnut desk">
+  <img src="media/android-story.png" width="32%" alt="The illustrated back of a photo with a note above fishing boats at sunset">
+</p>
 
 ## A journal for the whole roll　The swan leaves frame two
 
@@ -120,9 +139,9 @@ Click **应用标注** (Apply) to return to the roll. The editor also includes s
 
 ### Downloads, updates and privacy
 
-**Android 1.3.0** · [APK](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.3.0/microfilm.apk) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.3.0/SHA256SUMS.txt). The gear on the home screen lets you disable startup checks or check manually. Confirm the download and the app checks the file, package name, version and signing certificate before Android asks you to install it. Update in place to keep your drafts.
+**Android 1.4.0** · [APK](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.4.0/microfilm.apk) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/download/android-v1.4.0/SHA256SUMS.txt). The gear on the home screen lets you disable startup checks or check manually. Confirm the download and the app checks the file, package name, version and signing certificate before Android asks you to install it. Update in place to keep your drafts.
 
-**Windows 1.3.0 · 64-bit** · [Portable app](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/latest/download/SHA256SUMS.txt).
+**Windows 1.4.0 · 64-bit** · [Portable app](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) · [Checksum](https://github.com/if-endless/microfilm-releases/releases/latest/download/SHA256SUMS.txt).
 
 Save [microfilm.exe](https://github.com/if-endless/microfilm-releases/releases/latest/download/microfilm.exe) in a folder you can write to. If you’re using 1.1.2 or earlier, download the current version manually. If the app doesn’t reopen after an update, double-click the executable again.
 
